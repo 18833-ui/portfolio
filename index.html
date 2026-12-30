@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antoine Gauthier, portfolio</title>
+<meta name="description" content="Portfolio d’Antoine Gauthier, designer graphique : identité visuelle, direction artistique et sites internet.">
+<link rel="preload" href="font/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="video/poster.webp" as="image">
+<style>
+@font-face{font-family:Archivo;src:url(font/archivo.woff2) format('woff2');font-weight:400 600;font-stretch:100% 125%;font-display:swap}
+:root{--bg:#f3f1ec;--ink:#0a0a0a;--mute:#69665f;--cell:#e8e5de;--pad:clamp(18px,3.2vw,48px);--e:cubic-bezier(.2,.7,.1,1);color-scheme:light}
+:root[data-theme=dark]{--bg:#08090b;--ink:#f1f1ee;--mute:#8d8f95;--cell:#121419;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;overflow-x:clip}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 'Archivo',Helvetica,Arial,sans-serif;font-stretch:100%;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .5s,color .5s}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+img,video{display:block;max-width:100%;height:auto}
+.lab{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+.mu{color:var(--mute)}
+.wide{font-stretch:125%;font-weight:600;letter-spacing:-.02em;text-transform:uppercase}
+.logo{display:block;fill:currentColor}
+.pl{position:absolute;width:11px;height:11px;pointer-events:none}
+.pl::before,.pl::after{content:"";position:absolute;background:var(--ink)}
+.pl::before{left:5px;top:0;width:1px;height:11px}.pl::after{top:5px;left:0;width:11px;height:1px}
+:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gthr" viewBox="0 0 1712 321"><path fill-rule="evenodd" d="M170.1 316.0C128.0 312.5 93.8 301.7 66.0 283.2C54.1 275.3 35.8 256.9 28.1 245.1C10.6 218.4 2.9 188.4 4.3 153.5C5.6 122.9 13.2 98.5 28.7 75.1C35.8 64.5 51.6 48.5 63.3 40.3C81.0 27.8 105.1 17.4 129.5 11.7C177.6 0.4 239.5 2.5 289.9 17.1C299.2 19.8 307.8 22.8 308.9 23.6C309.3 23.9 313.8 80.3 313.5 80.7C313.4 80.9 308.9 79.0 303.4 76.6C253.9 54.8 182.3 49.9 135.9 65.0C117.0 71.2 99.9 82.2 89.3 94.9C82.3 103.3 74.7 119.0 72.0 130.3C66.4 154.0 67.8 182.2 75.7 201.9C84.9 225.1 101.7 241.1 127.5 251.3C147.5 259.2 167.0 262.4 196.5 262.4C222.0 262.5 236.6 260.7 258.2 254.9L266.0 252.8L266.0 221.9L266.0 191.0L223.0 191.0L180.0 191.0L180.0 165.5L180.0 140.0L252.8 140.2L325.5 140.5L325.8 210.7L326.0 280.8L318.8 285.5C296.2 300.0 265.5 310.2 230.9 314.5C215.7 316.4 184.1 317.2 170.1 316.0ZM587.0 187.0L587.0 64.0L528.5 64.0L470.0 64.0L470.0 37.5L470.0 11.0L619.0 11.0L768.0 11.0L768.0 37.5L768.0 64.0L709.5 64.0L651.0 64.0L651.0 187.0L651.0 310.0L619.0 310.0L587.0 310.0L587.0 187.0ZM920.0 161.0L920.0 12.0L952.0 12.0L984.0 12.0L984.0 72.5L984.0 133.0L1077.0 133.0L1170.0 133.0L1170.0 72.5L1170.0 12.0L1202.5 12.0L1235.0 12.0L1234.8 160.8L1234.5 309.5L1202.5 309.5L1170.5 309.5L1170.2 247.8L1170.0 186.0L1077.0 186.0L984.0 186.0L984.0 248.0L984.0 310.0L952.0 310.0L920.0 310.0L920.0 161.0ZM1398.5 308.8C1398.2 308.1 1398.1 240.9 1398.2 159.5L1398.5 11.5L1504.5 11.5C1603.2 11.5 1611.2 11.6 1621.0 13.3C1656.2 19.5 1681.4 36.2 1693.9 61.5C1700.8 75.4 1702.5 83.1 1702.5 101.5C1702.5 115.2 1702.1 118.7 1700.2 125.4C1693.7 148.0 1677.0 166.9 1654.5 177.1C1645.7 181.1 1631.1 184.9 1619.1 186.3L1609.4 187.5L1658.2 248.0C1685.0 281.3 1707.0 308.8 1707.0 309.2C1707.0 309.7 1689.5 310.0 1668.2 310.0L1629.4 310.0L1584.4 251.8L1539.5 193.5L1501.2 193.2L1463.0 193.0L1462.8 251.2L1462.5 309.5L1430.7 309.8C1405.8 310.0 1398.8 309.8 1398.5 308.8ZM1611.4 137.6C1624.8 133.6 1632.5 127.6 1635.9 118.5C1642.0 102.2 1637.9 82.0 1626.9 74.0C1621.5 70.1 1613.8 67.3 1603.3 65.5C1596.3 64.3 1582.9 64.0 1528.9 64.0L1463.0 64.0L1463.0 102.0L1463.0 140.1L1534.2 139.7C1599.0 139.4 1606.0 139.2 1611.4 137.6Z"/></symbol></svg>
+
+<style>
+#load{position:fixed;inset:0;z-index:100;background:var(--bg);color:var(--ink);display:grid;place-items:center;transition:opacity .9s var(--e),visibility .9s}
+#load.out{opacity:0;visibility:hidden}
+#load .in{width:min(56vw,520px);display:grid;gap:18px}
+#load svg{width:100%;aspect-ratio:1712/321;animation:wipe 1.1s var(--e) both}
+#load .sp{width:11px;height:11px;position:relative;animation:spin 1.2s linear infinite}
+#load .sp::before,#load .sp::after{content:"";position:absolute;background:var(--ink)}#load .sp::before{left:5px;top:0;width:1px;height:11px}#load .sp::after{top:5px;left:0;width:11px;height:1px}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes spin{to{transform:rotate(360deg)}}
+#load .bar{height:1px;background:color-mix(in srgb,var(--ink) 18%,transparent);position:relative;overflow:hidden}
+#load .bar i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
+#load .row{display:flex;justify-content:space-between}
+@keyframes lg{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+</style>
+<div id="load" aria-hidden="true"><div class="in"><svg class="logo"><use href="#gthr"/></svg><div class="bar"><i id="lb"></i></div><div class="row lab"><span class="sp"></span><span id="pct">0</span></div></div></div>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px var(--pad);border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);transition:background .5s}
+header .home svg{height:14px;width:auto;aspect-ratio:1712/321}
+header .r{display:flex;align-items:center;gap:clamp(16px,3vw,40px)}
+header nav{display:flex;gap:clamp(14px,2.6vw,34px)}
+header nav a{position:relative;padding:4px 0;white-space:nowrap}
+header nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--e)}
+header nav a:hover::after,header nav a[aria-current]::after{transform:scaleX(1);transform-origin:left}
+.th{display:flex;align-items:center;gap:8px}
+.th .sw{width:24px;height:12px;border:1px solid var(--ink);border-radius:8px;position:relative}
+.th .sw::after{content:"";position:absolute;top:2px;left:2px;width:6px;height:6px;border-radius:50%;background:var(--ink);transition:transform .4s var(--e)}
+:root[data-theme=dark] .th .sw::after{transform:translateX(12px)}@media(max-width:640px){#thl{display:none}header{flex-wrap:wrap;gap:10px;padding-block:14px 10px}header .r{display:contents}header .th{order:1}header nav{order:2;width:100%;justify-content:space-between;gap:10px}html{scroll-padding-top:96px}}
+main{min-height:80vh}
+.view{animation:fade .6s var(--e) both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+<header>
+  <a class="home" href="#accueil" aria-label="GTHR, accueil"><svg class="logo"><use href="#gthr"/></svg></a>
+  <div class="r">
+    <nav class="lab"><a href="#accueil" data-n="home">Projets</a><a href="#a-propos" data-n="a-propos">Parcours</a><a href="#contact" data-n="contact">Contact</a></nav>
+    <button class="th lab" id="th" aria-label="Changer de mode"><span id="thl">Clair</span><span class="sw"></span></button>
+  </div>
+</header>
+
+<style>
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:min(62vh,680px)}
+.strip a{overflow:hidden}.strip img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--e)}.strip a:hover img{transform:scale(1.04)}
+.reel{position:relative;margin:var(--pad);margin-bottom:clamp(60px,7vw,110px)}
+.reel .fr{position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;background:#0b0b0b}
+.reel video,.reel .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel .sl img{opacity:0;transition:opacity .6s}.reel .sl img.on{opacity:1}
+.reel .p1{top:-5px;left:-5px}.reel .p2{top:-5px;right:-5px}.reel .p3{bottom:-5px;left:-5px}.reel .p4{bottom:-5px;right:-5px}
+.reel .snd{position:absolute;right:0;bottom:-30px;color:var(--ink)}
+.intro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:20px;padding:clamp(30px,5vw,70px) var(--pad) clamp(50px,7vw,110px);align-items:end}
+.intro h1{grid-column:1/span 8;margin:0;font-size:clamp(38px,6vw,92px);line-height:.95;}
+.intro div{grid-column:8/span 5;display:grid;gap:10px}.intro p{margin:0;font-size:17px;line-height:1.5}
+.ih{display:flex;justify-content:space-between;align-items:center;margin:0 var(--pad);padding:12px 0;border-top:1px solid var(--ink)}
+.tog{display:flex;gap:16px}.tog button{opacity:.4;transition:opacity .3s}.tog button[aria-pressed=true]{opacity:1}
+.ed{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,1.8vw,24px);row-gap:clamp(70px,9vw,140px);padding:clamp(40px,6vw,90px) var(--pad);align-items:start}
+.ed a{display:block;position:relative}
+.ed .ph{position:relative}
+.ed .ph .pl{opacity:0;transition:opacity .4s}
+.ed .ph .p1{top:-14px;left:-14px}.ed .ph .p2{top:-14px;right:-14px}.ed .ph .p3{bottom:-14px;left:-14px}.ed .ph .p4{bottom:-14px;right:-14px}
+.ed a:hover .pl{opacity:1}
+.ed .ph div{overflow:hidden}
+.ed img,.ed video{width:100%;transition:transform 1.3s var(--e)}
+.ed a:hover img,.ed a:hover video{transform:scale(1.03)}
+.ed .cap{display:flex;justify-content:space-between;gap:12px;margin-top:14px}
+.ser{margin:clamp(50px,7vw,110px) 0}.ed .ser{grid-column:1/-1;margin:0 calc(-1*var(--pad))}
+.sh{display:flex;justify-content:space-between;align-items:center;padding:0 var(--pad) 8px}.sh .ar{display:flex}.sh button{width:44px;height:44px;font-size:18px}.sh button:hover{opacity:.5}
+.rail{display:flex;gap:clamp(10px,1.4vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);padding:0 var(--pad) 14px;scrollbar-width:thin}
+.ser .rail img{flex:none;width:auto;height:min(74vh,760px);aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start}
+.list{margin:0 var(--pad) 40px}
+.list a{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);transition:padding .5s var(--e)}
+.list a:hover{padding-left:14px}
+.list .t{font-size:clamp(24px,4vw,56px);line-height:1}
+#pv{position:fixed;z-index:30;pointer-events:none;width:280px;opacity:0;transform:translate(-50%,-50%) scale(.92);transition:opacity .3s,transform .4s var(--e)}#pv.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+@media(max-width:760px){.ser .rail img{height:auto;width:76vw}.intro h1,.intro div{grid-column:1/-1}.strip{height:44vh}.strip a:nth-child(n+4){display:none}.strip{grid-template-columns:repeat(3,minmax(0,1fr))}.ed a{grid-column:1/-1!important;margin-top:0!important}.list a{grid-template-columns:34px minmax(0,1fr)}.list .m{display:none}#pv{display:none}}
+</style>
+
+<main id="app"></main>
+<img id="pv" alt="">
+
+<style>
+.top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:34px;padding:clamp(40px,7vw,110px) var(--pad) clamp(36px,5vw,70px)}
+.top .nv{grid-column:1/-1;display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:12px}
+.top h1{grid-column:1/-1;margin:0;font-size:clamp(40px,7.6vw,118px);line-height:.92}
+.top dl{grid-column:1/span 4;margin:0;display:grid;grid-template-columns:86px minmax(0,1fr);row-gap:9px;align-content:start}
+.top dd{margin:0}
+.top p{grid-column:6/span 7;margin:0;font-size:clamp(17px,1.4vw,20px);line-height:1.55}
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);padding:0 var(--pad);align-items:start}
+.gal figure{margin:0}
+.next{display:block;margin:clamp(80px,10vw,150px) var(--pad) 0;border-top:1px solid var(--ink);padding-top:12px}
+.next .t{display:block;margin-top:20px;font-size:clamp(34px,6.4vw,100px);line-height:.95;transition:opacity .4s}
+.next:hover .t{opacity:.5}
+@media(max-width:760px){.top dl,.top p,.gal figure{grid-column:1/-1!important}}
+.band{margin:var(--pad);position:relative;border-top:1px solid var(--ink)}
+.band .in{padding:clamp(40px,7vw,110px) clamp(20px,4vw,60px) clamp(28px,3vw,44px);display:grid;gap:clamp(24px,3vw,40px)}
+.band.tall .in{min-height:calc(100vh - 140px);align-content:space-between}
+.band h1{margin:0;font-size:clamp(40px,7.6vw,118px);line-height:.92}
+.band p{margin:0;max-width:760px;font-size:clamp(18px,1.7vw,24px);line-height:1.35}
+.band .meta{display:flex;flex-wrap:wrap;gap:12px 36px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);padding-top:12px}
+.band .mail{font-size:clamp(21px,5.6vw,88px);line-height:1;font-weight:500;letter-spacing:-.03em;word-break:break-word}
+.band .soc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.band .soc a{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:12px;font-size:clamp(18px,2vw,28px);transition:opacity .3s}
+.band .soc a:hover{opacity:.6}
+.need a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 20px;gap:24px;padding:20px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);font-size:clamp(17px,1.5vw,21px);line-height:1.35;transition:padding .5s var(--e)}
+.need a:hover{padding-left:12px}
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:16px}.plan h3{font-size:clamp(20px,1.9vw,27px)}.plan p{font-size:17px;margin-top:10px}
+.cv{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin:clamp(40px,6vw,90px) var(--pad) 0}
+.cv .k{grid-column:1/span 3;margin:0;border-top:1px solid var(--ink);padding-top:10px}
+.cv .v{grid-column:4/span 9;border-top:1px solid var(--ink)}
+.cv article{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:16px 0 22px;border-bottom:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+.cv h3{margin:0 0 4px;font-size:clamp(18px,1.6vw,22px);font-weight:500;letter-spacing:-.01em}
+.cv p{margin:0;line-height:1.55}
+.cv ul{margin:12px 0 0;padding-left:18px;line-height:1.6}
+.cv .sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 24px;padding-top:16px}
+.cv .sk h3{margin-bottom:8px}
+.cv .big{padding-top:14px;font-size:clamp(22px,2.4vw,34px);line-height:1.25;letter-spacing:-.02em}
+@media(max-width:760px){.cv .k,.cv .v{grid-column:1/-1}.cv .k{border-top:0}.cv article{grid-template-columns:1fr;gap:6px}.cv .sk,.plan{grid-template-columns:1fr}.need a{grid-template-columns:minmax(0,1fr);gap:4px}.need a span:last-child{display:none}.band .soc{grid-template-columns:1fr}}
+footer{background:var(--ink);color:var(--bg);margin-top:clamp(80px,10vw,160px);position:relative}
+footer .q{padding:clamp(50px,7vw,110px) var(--pad) 0;margin:0;font-size:clamp(22px,2.6vw,38px);line-height:1.2;letter-spacing:-.02em;max-width:900px}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px 30px;margin:clamp(40px,5vw,70px) var(--pad) 0;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--bg) 35%,transparent)}
+footer .row a:hover{opacity:.6}
+footer .mk{padding:clamp(40px,6vw,90px) var(--pad) clamp(20px,3vw,40px)}
+footer .mk svg{width:100%;aspect-ratio:1712/321;fill:currentColor}
+footer .bt{display:flex;justify-content:space-between;padding:0 var(--pad) 22px}
+.ed{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:clamp(34px,4vw,64px)}.ed a{grid-column:auto!important;margin-top:0!important}.ed .ph img,.ed .ph video{aspect-ratio:1/1;height:auto;object-fit:cover;object-position:50% 15%;display:block}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure{grid-column:auto!important;aspect-ratio:var(--r,1);background:color-mix(in srgb,var(--ink) 6%,transparent);display:grid;place-items:center;overflow:hidden}.gal img,.gal video{width:100%!important;max-width:none!important;height:100%;min-height:0;object-fit:contain;display:block}.gal [data-c]{object-fit:cover}.gal img{cursor:zoom-in}
+#zm{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0d0d0df2}#zm img{width:100%;height:100%;object-fit:contain;padding:24px;cursor:zoom-out}#zm button{position:fixed;top:18px;right:22px;color:#fff;background:none;border:0;font:inherit;font-size:15px;cursor:pointer;padding:10px}
+@media(max-width:760px){.ed,.gal{grid-template-columns:minmax(0,1fr)}}
+:root{--g:clamp(8px,1.1vw,18px)}
+.ed{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--g);row-gap:clamp(26px,3vw,46px)}.ed .ph img,.ed .ph video{aspect-ratio:4/5;object-position:50% 50%}
+.ed .cap{margin-top:10px;flex-wrap:wrap;gap:2px 12px}
+.intro,.top{column-gap:var(--g)}.intro div{grid-column:9/span 4}
+.top p{grid-column:7/span 6}.top dl{grid-column:1/span 5}
+.gal{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--g)}.gal .row{display:grid;gap:var(--g)}.gal .row.solo{max-width:62%;margin-inline:auto;width:100%}
+.gal figure{aspect-ratio:auto;min-width:0}.gal img,.gal video{object-fit:cover}
+footer .row{margin-top:0;padding-top:clamp(26px,3vw,40px);border-top:0}a[href^="mailto"]{text-transform:none!important;letter-spacing:0}footer a[href^="mailto"]{font-size:14px}
+@media(max-width:1000px){.ed{grid-template-columns:repeat(2,minmax(0,1fr))}.intro div,.top p{grid-column:7/span 6}}
+@media(max-width:760px){.gal .row{grid-template-columns:minmax(0,1fr)!important}.gal .row.solo{max-width:none}.ed{grid-template-columns:repeat(2,minmax(0,1fr))}.ed a{grid-column:auto!important}.ed .cap .mu{display:none}.intro div,.top p,.top dl{grid-column:1/-1}}
+footer{background:var(--bg);color:var(--ink)}footer .row{margin-top:0;padding-top:14px;border-top:1px solid var(--ink)}
+.strip{height:min(66vh,720px)}.strip a{position:relative}.strip .lab{position:absolute;left:12px;bottom:12px;background:var(--bg);color:var(--ink);padding:5px 8px;opacity:0;transition:opacity .3s}.strip a:hover .lab,.strip a:focus-visible .lab{opacity:1}
+@media(max-width:760px){.strip{height:52vh}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.top p{font-size:clamp(14px,1.05vw,16px)!important;line-height:1.5!important}
+.strip+.ih{margin-top:clamp(28px,3vw,48px)}.ed{padding-top:clamp(18px,2vw,30px);padding-bottom:clamp(30px,4vw,60px)}.ed.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reel{margin-top:0;margin-bottom:clamp(30px,3.4vw,54px)}
+.ed+.ed{padding-top:0}.reel+.ed{padding-bottom:clamp(26px,3vw,46px)}
+.strip{display:flex;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none;overscroll-behavior-x:contain}.strip::-webkit-scrollbar{display:none}
+.strip a,.strip a:nth-child(n+4){display:block;flex:0 0 18.8%}.strip.drag{cursor:grabbing}.strip.drag a{cursor:grabbing}.strip img{-webkit-user-drag:none}
+@media(max-width:1000px){.strip a,.strip a:nth-child(n+4){flex-basis:29%}}
+@media(max-width:760px){.strip a,.strip a:nth-child(n+4){flex-basis:42%}}
+.gal .pg{box-shadow:inset 0 0 0 1px rgba(0,0,0,.1);position:relative}.gal .pg::after{content:"";position:absolute;inset:0;border:1px solid rgba(0,0,0,.1);pointer-events:none}
+.ed,.ed.two{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.ed,.ed.two{grid-template-columns:repeat(2,minmax(0,1fr))}.ed a:last-child:nth-child(odd){grid-column:1/-1!important}}
+
+
+
+.reel{margin:0!important}.reel .fr{aspect-ratio:auto;height:min(calc(100svh - 62px),56.25vw)}.reel .pl,.reel .snd{display:none}
+.lede{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 24px;align-items:baseline;padding:16px var(--pad) clamp(56px,7vw,110px)}.lede a{justify-self:end;border-bottom:1px solid;padding-bottom:4px}
+.five{padding:0 var(--pad) clamp(56px,7vw,110px)}.fh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;padding-bottom:clamp(18px,2vw,30px)}
+.fh h2{margin:0;font-size:clamp(38px,6vw,92px);line-height:.95;letter-spacing:-.04em;text-transform:uppercase}.fh p{margin:0;font-size:16px;line-height:1.45;max-width:32em}
+.fg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,.8vw,12px)}.fg a>div{overflow:hidden;aspect-ratio:9/16}.fg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.3s var(--e)}.fg a:hover img{transform:scale(1.03)}.fg .lab{display:block;padding-top:10px}
+@media(max-width:760px){.lede{grid-template-columns:1fr auto}.lede span:nth-child(even),.lede a{justify-self:end}.fh{grid-template-columns:1fr;gap:12px}.reel .fr{height:auto;aspect-ratio:4/5}.fg{display:flex;overflow-x:auto;margin-right:calc(var(--pad)*-1);scroll-snap-type:x proximity}.fg a{flex:0 0 62vw;scroll-snap-align:start}}
+
+/* trois styles : titre, texte, legende */
+.cv h3,.cv h3 *{text-transform:none!important;font-weight:500!important}
+.top h1,.next .t,.band h1,.intro h1,.fh h2,.band .mail{font-stretch:125%!important;font-weight:600!important;font-size:clamp(34px,6vw,92px)!important;line-height:.95!important;letter-spacing:-.02em!important;text-transform:uppercase}
+.band .mail{font-size:clamp(17px,4.6vw,76px)!important;text-transform:none!important}
+body,.top p,.fh p,.cv p,.cv ul,.cv h3,.plan p,.need a,.intro p{font-size:16px!important;text-transform:none;line-height:1.5!important;letter-spacing:0!important}
+.band p,.band .soc a,.cv .big,.plan h3,.list .t,footer .q{font-size:clamp(19px,1.7vw,24px)!important;line-height:1.35!important;letter-spacing:-.01em!important;font-weight:400!important;font-stretch:100%!important;text-transform:none!important}
+.lab,.tog button,footer a[href^="mailto"]{font-size:11px!important;line-height:1.5;letter-spacing:.06em!important;text-transform:uppercase!important;font-weight:500!important;font-stretch:100%}
+
+@media(max-width:760px){header nav a,.tog button,footer a,.lede a,.band .meta a,.top a.lab,.band .mail a,a.mail{position:relative}header nav a::before,.tog button::before,footer a::before,.lede a::before,.band .meta a::before,.top a.lab::before{content:"";position:absolute;inset:-9px -6px}}
+
+.band p,.cv .big{font-size:16px!important;line-height:1.5!important;letter-spacing:0!important}.band p{max-width:62ch}
+
+.band .in{padding-left:0;padding-right:0}
+.cv ul{list-style:none;padding:0;margin:20px 0 6px;display:grid;gap:12px}.cv li{position:relative;padding-left:22px}.cv li::before{content:"–";position:absolute;left:0;color:var(--mute)}
+@media(min-width:761px){.cv .k{grid-column:1/span 2}.cv .v{grid-column:3/span 10}.cv article{grid-template-columns:112px minmax(0,1fr)}}
+.fh{grid-template-columns:minmax(0,1fr)!important}
+</style>
+<footer>
+ <div class="row lab"><a href="mailto:gauthierantoine35@gmail.com">gauthierantoine35@gmail.com</a><a href="https://www.linkedin.com/in/antoine-gauthier-a75477203/">LinkedIn</a><span>06 29 17 04 89</span><a href="#a-propos">Parcours</a></div>
+ <div class="mk"><svg class="logo" role="img" aria-label="GTHR"><use href="#gthr"/></svg></div>
+ <div class="bt lab"><span>© 2026 Antoine Gauthier</span><span>Rennes, Paris</span></div>
+</footer>
+
+<script>
+{
+const P=[
+{"id":"lacoste-by-theo-curin","t":"Lacoste By Théo Curin","k":"Natation, film, 3D","c":"Lacoste, via SuperSuper","f":"Film, boutique des Champs-Élysées, juin 2024","r":"Modélisation et textures 3D, set design","x":"Création d’un crocodile en 3D pour le film du nageur Théo Curin. Sa texture bleue et réfléchissante évoque l’eau.","im":[["video/theo-a.mp4",1600,900,"img/thv.webp"],["img/th1.webp",1000,1250],["img/th2.webp",1000,1250],["img/th6.webp",1920,845],["img/th3.webp",1000,1250],["img/th4.webp",1000,1250],["img/th8.webp",1920,1080],["img/w4.webp",1784,1045],["img/w1.webp",1784,1045],["img/th5.webp",1000,1250],["img/theo.webp",609,1046],["img/th7.webp",1920,845],["img/c4d.webp",1004,648],["img/th9.webp",1920,1080]],"cv":["img/cv_theo2.webp",1200,1500],"ro":[[6],[7,8],[12,13],[0],[1,2],[3],[4,5],[11],[9,10]]},
+{"id":"lacoste-by-hirmane","t":"Lacoste By Hirmane","k":"Tennis, set design","c":"Lacoste, via SuperSuper","f":"Stage, film pour la boutique des Champs-Élysées, 2023","r":"Set design","x":"Création du set design pour un shooting vidéo Lacoste avec Hirmane, fondateur de The Ace Club : un court de tennis en terre battue peint dans le studio, et un cube en balles de tennis.","im":[["img/hi1.webp",1500,1959],["img/hi2.webp",1066,1476],["img/hi3.webp",1552,1087],["img/hi4.webp",1152,1728],["img/hi5.webp",757,1044],["img/hi6.webp",2133,1323],["img/hi7.webp",757,1040],["img/hi8.webp",757,1040],["img/hi9.webp",1551,1087],["img/hi10.webp",757,1048],["img/hi11.webp",1048,734]],"cv":["img/cv_hir.webp",1200,1500]},
+{"id":"lacoste-by-arnaud-di-pasquale","t":"Lacoste By Arnaud Di Pasquale","k":"Tennis, film, 3D","c":"Lacoste, via SuperSuper","f":"Film, boutique des Champs-Élysées, avril 2024","r":"DA junior, animation 3D, storyboard, set design","x":"Animation 3D, storyboard et set design pour le film du joueur de tennis Arnaud Di Pasquale : un crocodile en balles de tennis qui explose vers le spectateur.","im":[["video/croco-a.mp4",1920,1080,"img/crp.webp"],["video/lacoste-a.mp4",1920,1080,"img/lcp.webp"],["img/l2.webp",1920,1080],["img/l1.webp",1316,974],["img/adp.webp",878,1041]],"cv":["img/cv_arn2.webp",1200,1500]},
+{"id":"lacoste-by-celine-boutier","t":"Lacoste By Céline Boutier","k":"Golf, recherche, 3D","c":"Lacoste, via SuperSuper","f":"Film, juin 2024","r":"Storyboard, recherche 3D, set design","x":"Storyboard, recherches 3D et set design pour le film de la golfeuse Céline Boutier. Le crocodile en herbe, clin d’œil au green, est une piste menée en binôme et non retenue.","im":[["img/cb7.webp",1920,1080],["img/cb8.webp",1920,845],["video/boutier-a.mp4",1600,900,"img/cbv.webp"],["img/cb1.webp",1000,1250],["img/cb2.webp",1000,1250],["img/cb9.webp",1920,1080],["img/cb3.webp",1000,1250],["img/cb4.webp",1000,1250],["img/cb10.webp",1920,845],["img/cb5.webp",1000,1250],["img/cb6.webp",1000,1250],["img/ce1.webp",1011,1080],["img/ce7.webp",1011,1080],["video/celine-a.mp4",1600,900,"img/cep.webp"],["img/ce3.webp",1920,1080],["img/ce2.webp",1920,1080],["img/ce9.webp",1920,1080],["img/cb11.webp",1920,1080]],"cv":["img/cv_boutier.webp",1200,1500],"ro":[[0],[1],[2],[3,4],[5],[6,7],[8],[9,10],[11,12],[13],[14,15],[16,17]]},
+{"id":"lacoste-by-ysaora-thibus","t":"Lacoste By Ysaora Thibus","k":"Escrime, film","c":"Lacoste, via SuperSuper","f":"Film, boutique des Champs-Élysées, janvier 2024","r":"Set design, lumière, recherche visuelle","x":"Set design et lumière pour le film de l’escrimeuse Ysaora Thibus, autour de boîtes blanches modulables.","im":[["img/ys1.webp",1920,1080],["video/ysaora-a.mp4",1920,1080,"img/ysp.webp"],["img/ysp.webp",1920,1080],["img/ys4.webp",1920,1080],["img/ys3.webp",1920,1080]],"cv":["img/cv_ysa2.webp",1200,1500]},
+{"id":"lancome-gifting","t":"Lancôme Gifting","k":"Proposition de marque, 3D","c":"Lancôme, via SuperSuper","f":"Appel d’offres remporté","r":"DA, 3D, set design, suivi de production","x":"Direction artistique, 3D et set design pour la campagne cadeaux de Lancôme : 2 vidéos et 30 visuels autour du Domaine de la Rose. Film 3D réalisé avec La Crapule Studio.","im":[["img/g1.webp",1050,1043],["img/la3.webp",1400,1746],["video/ruban-a.mp4",1600,900,"img/lav.webp"],["img/la2.webp",1400,1746],["img/la1.webp",1400,1752],["img/la7.webp",2000,1050],["img/la4.webp",1400,1748],["img/lp15.webp",1427,1782],["img/la5.webp",2400,864],["img/lp8.webp",1422,1778],["img/lp9.webp",1422,1778],["img/lb1.webp",2000,1066],["img/lp14.webp",1422,1778],["img/lp3.webp",1422,1778],["img/lb2.webp",2000,1239],["img/g5.webp",1607,1042],["img/g6.webp",1518,724]],"cv":["img/cv_gift2.webp",1200,1500]},
+{"id":"montacroix","t":"Montacroix","k":"Marque, 3D","c":"Marque fictive","f":"Projet personnel","r":"Identité, 3D, produit","x":"Une marque de vélos haut de gamme imaginée de zéro : du noir et un seul point rouge.","im":[["img/mcf1.webp",1200,1500],["img/mcg1.webp",1200,1500],["img/mcf2.webp",1200,1500],["img/mt7.webp",1712,2352],["img/mt6.webp",1712,2352],["img/mcl.webp",1122,1402],["img/mt4.webp",1619,2160],["img/mt1.webp",1706,2160],["img/mt5.webp",1520,2160],["img/mlogo.webp",2000,1125],["img/mch1.webp",2000,1125],["img/mch2.webp",2000,1125],["img/mch3.webp",2000,1125],["img/mt2.webp",1706,2160],["img/mt3.webp",1520,2160]],"ro":[[0,1,2],[3,4],[5,6],[7,8],[9],[10],[11],[12],[13,14]],"cv":["img/cv_monta2.webp",1200,1500]},
+{"id":"le-perron","t":"Le Perron","k":"Identité, campagne, événement","c":"Événement fictif","f":"Projet de concept, décembre 2026","r":"Nom, logo, charte, affiches, presse, réseaux sociaux, textile, dossier partenaires","x":"Direction artistique d’un rassemblement d’automobiles anciennes dans un château, du logo aux affiches et à la presse. Projet fictif. Photos de sources diverses et Unsplash, droits réservés à leurs auteurs. Production assistée par IA.","im":[["img/pg0.webp",1400,1750],["img/pg1.webp",1400,1750],["img/lt1.webp",941,1672],["img/lt2.webp",1126,1397],["img/lt3.webp",1044,1507],["img/w_aff.webp",2000,1125],["img/x_coffre.webp",1400,1750],["img/x_chien.webp",1400,1750],["img/w_court.webp",2000,1125],["img/pg2.webp",1400,1750],["img/pg4.webp",1400,1750],["img/w_typo.webp",2000,1125],["img/pg8.webp",1400,1750],["img/pg10.webp",1400,1750],["img/w_chien.webp",2000,1125],["img/pg9.webp",1400,1750],["img/pg11.webp",1400,1750],["img/w_arbre.webp",2000,1125],["img/pg12.webp",1400,1750],["video/perron4-a.mp4",1080,1350,"img/pgv.webp"],["img/w_gants.webp",2000,1125],["img/pg14.webp",1400,1750],["img/pg15.webp",1400,1750],["img/w_feed.webp",2000,1125],["img/pg16.webp",1400,1750],["img/pg3.webp",1400,1750],["img/pg18.webp",1400,1750],["img/w_dej.webp",2000,1125],["img/w_coffre.webp",2000,1125],["img/w_logo.webp",2000,1125]],"cv":["img/pg0.webp",1400,1750],"ro":[[0,1],[2,3,4],[5],[6,7],[8],[9,10],[11],[12,13],[14],[15,16],[17],[18,19],[20],[21,22],[23],[24,25,26],[27,28],[29]]},
+{"id":"lancome-1111","t":"Lancôme 11.11","k":"Campagne, 3D","c":"Lancôme, via SuperSuper","f":"Pitch créatif, novembre 2024","r":"Direction artistique, 3D","x":"Proposition de campagne pour le 11.11 de Lancôme : un train 3D, le Happiness Express, traverse trois univers de la marque.","im":[["img/el4.webp",1400,1753],["img/el6.webp",1400,1750],["img/ep02.webp",2000,1050],["img/el5.webp",1920,1080],["img/ep06.webp",2000,1050],["img/ep07.webp",2000,1050],["img/ep08.webp",2000,1050],["img/ep03.webp",2000,1050],["img/ep09.webp",2000,1050],["img/ep10.webp",2000,1050],["img/ep11.webp",2000,1050],["img/ep12.webp",2000,1050]],"ro":[[0,1],[2],[3],[4],[5],[6],[7],[8,9],[10,11]],"cv":["img/cv_el.webp",1200,1500]},
+{"id":"salomon","t":"Salomon x Mike Horn","k":"Campagne, 3D, retail","c":"Salomon, collaboration imaginée","f":"Projet d’école, avec Pierre-Louis Godet, 2025","r":"Concept, habillage de la paire en 3D, affiche, carrousel Instagram, espace de vente, réalité augmentée","x":"Une édition limitée imaginée pour l’explorateur Mike Horn, avec son affiche, son carrousel Instagram et son espace de vente en réalité augmentée. Projet étudiant, sans lien avec la marque ni avec Mike Horn.","im":[["img/sab.webp",1400,1750],["img/sac.webp",1400,1750],["img/sa1.webp",2000,1125],["img/saa.webp",1400,1750],["img/sag.webp",1400,1750],["img/sa3.webp",1920,1080],["img/saf.webp",1400,1981],["video/salomon-a.mp4",1080,1920,"img/sav.webp"],["img/sa2.webp",2000,1125]],"cv":["img/saa.webp",1400,1750]},
+{"id":"feu-dissey","t":"Feu d’Issey","k":"Identité, packaging, retail","c":"Étude d’après Issey Miyake","f":"Projet de concept, sans lien avec la marque","r":"Identité, packaging, édition, web, vitrines","x":"Nouvelle identité imaginée pour le parfum Feu d’Issey : huit F dessinent un soleil, du flacon à la boutique.","im":[["img/fj1.webp",2480,1654],["img/fj2.webp",2000,1125],["img/fj3.webp",1200,1500],["img/fj4.webp",1200,1500],["img/fj5.webp",1200,1500],["img/fj6.webp",2360,1575],["img/fj7.webp",1560,1560],["img/fi5.webp",2000,1335],["img/fi3.webp",1300,868],["img/fj8.webp",2014,1344],["img/fi6.webp",1498,1000]],"ro":[[0],[1],[2,3,4],[5],[6,7],[8],[9],[10]],"cv":["img/cv_feu.webp",1200,1500]},
+{"id":"drive-me-human","t":"Drive Me Human","k":"Campagne, affiches","c":"GTHR, projet personnel","f":"SELF.DESIGN 001","r":"DA, CGI, image, graphisme","x":"Une campagne qui croise mode et design automobile : jantes, calandres et capots deviennent des accessoires.","im":[["img/d4.webp",1597,2200],["img/d1.webp",1360,1948],["img/dm3.webp",2200,1233],["img/d2.webp",1547,2200],["img/d3.webp",1547,2200],["img/dm1.webp",2200,1233],["img/d7.webp",716,988],["img/d8.webp",1024,1466],["img/dm2.webp",2200,1233],["img/d9.webp",2000,1415]],"cv":["img/cv_drive2.webp",1200,1500],"ro":[[0,1],[2],[3,4],[5],[6,7],[8],[9]]},
+{"id":"lancome-vto","t":"Lancôme VTO","k":"Campagne beauté, digital","c":"Lancôme, via SuperSuper","f":"Proposition créative, octobre 2023","r":"Direction artistique","x":"Univers visuel imaginé pour l’essayage de maquillage en réalité augmentée de Lancôme : campagne, bannières, visuels animés et page web.","im":[["img/vt1.webp",1200,1505],["img/vt2.webp",1200,1505],["img/vt7.webp",2000,1108],["img/vt3.webp",1200,1505],["img/vt4.webp",1200,1505],["img/vt8.webp",1912,1050],["img/vt5.webp",1200,1505],["img/vt6.webp",1200,1505]],"cv":["img/cv_vto.webp",1200,1501]},
+{"id":"prada-digital-craft","t":"Prada, Digital Craft","k":"CGI, luxe","c":"Étude de concept, Prada","f":"Projet personnel","r":"3D, CGI, direction visuelle","x":"Étude 3D d’un sac Prada iconique, traité comme une sculpture.","im":[["img/pr1.webp",950,1350],["img/pr3.webp",1066,1350],["img/pr4.webp",968,692],["img/pr2.webp",1066,1350]],"cv":["img/cv_prada.webp",1200,1500]}
+];
+const N=i=>String(i+1).padStart(2,'0'),T=String(P.length).padStart(2,'0');
+const LY=[['1/span 12',0],['1/span 12',0],['1/span 5',0],['8/span 5','22%'],['1/span 4',0],['6/span 7','12%'],['1/span 12',0],['1/span 5',0],['6/span 7','18%'],['1/span 12',0],['1/span 7',0],['9/span 4','30%'],['1/span 7',0],['9/span 4','16%'],['1/span 4',0],['6/span 7','14%'],['1/span 7',0],['9/span 4','14%']];
+const app=document.getElementById('app'),root=document.documentElement,pv=document.getElementById('pv');
+let cur=location.hash.slice(1)||'accueil';
+const small=u=>u.replace('.webp','-s.webp');
+const src=(u,w,sz)=>w>800&&(u.includes('cv_')||u=='img/pg0.webp'||u=='img/saa.webp')?`src="${u}" srcset="${small(u)} 800w, ${u} ${w}w" sizes="${sz}"`:`src="${u}"`;
+const nc=navigator.connection||{};let lite=innerWidth<=760||nc.saveData||/2g|3g/.test(nc.effectiveType||'')||(nc.downlink&&nc.downlink<1.2);
+const vs=u=>lite?u.replace('-a.mp4','-b.mp4'):u;
+const pic=(a,alt,st='',ctl='',sz='(max-width:760px) 50vw, 33vw',now=0)=>a[3]?`<video class="clip" data-src="${a[0]}" width="${a[1]}" height="${a[2]}" poster="${a[3]}" aria-label="${alt}" muted loop playsinline preload="none" ${ctl} ${st}></video>`:`<img ${src(a[0],a[4]||a[1],sz)} width="${a[1]}" height="${a[2]}" alt="${alt}" decoding="async" ${now?'fetchpriority="high"':'loading="lazy"'} ${st}>`;
+const PL='<span class="pl p1"></span><span class="pl p2"></span><span class="pl p3"></span><span class="pl p4"></span>';
+let mode='ed';try{mode=localStorage.getItem('gthr-mode4')||'ed'}catch(e){}
+
+const INTRO=`<section class="intro"><h1 class="wide">Antoine<br>Gauthier</h1><div><p>Directeur artistique et graphiste. Identité visuelle, affiche, édition, image, 3D et motion.</p><p>Deux ans en studio à Paris, chez SuperSuper, pour Lacoste et Lancôme.</p></div></section>`;
+const SER=['Phare et roue, Porsche','Aileron et feux, KTM','Appuie-tête et logo Speedster','Ouïes et logo targa','Aile et passage de roue','Vitre et ouïes latérales','Arrière et double échappement'];
+const series=()=>`<section class="ser" aria-label="Série automobile en noir et blanc"><div class="sh lab"><span>Série automobile, noir et blanc</span><span class="ar"><button data-s="-1" aria-label="Photo précédente">←</button><button data-s="1" aria-label="Photo suivante">→</button></span></div><div class="rail" tabindex="0">${SER.map((t,i)=>`<img src="img/nb${i+1}.webp" width="1080" height="1350" alt="${t}" decoding="sync">`).join('')}</div></section>`;
+function home(){
+ const ed=(x,y)=>`<div class="ed${y?' two':''}">${P.slice(x,y).map((p,j)=>{const i=j+x;return `<a href="#${p.id}"><div class="ph">${PL}<div>${pic(p.cv,p.t)}</div></div><div class="cap lab"><span>${N(i)}&nbsp;&nbsp;${p.t}</span><span class="mu">${p.k}</span></div></a>`}).join('')}</div>`;
+ const li=`<div class="list">${P.map((p,i)=>`<a href="#${p.id}" data-i="${small(p.cv[0])}"><span class="lab mu">${N(i)}</span><span class="t wide">${p.t}</span><span class="m lab mu">${p.k}</span></a>`).join('')}</div>`;
+ const top=`<h1 class="vh">Antoine Gauthier, portfolio</h1><section class="lede lab"><span>Antoine Gauthier</span><span>Designer graphique</span><span>Paris, Rennes</span><a href="#contact">Me contacter</a></section>`,rl=`<section class="reel"><div class="fr"><video id="vid" data-src="video/montage-a.mp4" muted loop playsinline preload="none" poster="video/poster.webp" aria-label="Showreel GTHR"></video></div>
+  ${PL}<button class="snd lab" id="snd" hidden>Son</button></section>`;
+ const five=`<section class="five"><div class="fh"><h2>Lacoste By</h2></div><div class="fg">${[['theo2',0],['hirmane',1],['arn2',2],['boutier',3],['ysa2',4]].map(([s,i])=>`<a href="#${P[i].id}"><div><img src="img/h_${s}.webp" loading="lazy" decoding="async" width="800" height="1429" alt="${P[i].t}"></div><span class="lab">${P[i].t.replace('Lacoste By ','')}</span></a>`).join('')}</div></section>`;
+ return rl+top+(mode=='list'?'':five)+`<div class="ih lab"><span>${mode=='list'?`Projets (${T})`:`Autres projets (${T-5})`}</span><div class="tog"><button data-m="ed" aria-pressed="${mode=='ed'}">Images</button><button data-m="list" aria-pressed="${mode=='list'}">Liste</button></div></div>`+(mode=='list'?li:ed(5));
+}
+function project(p){
+ const i=P.indexOf(p),nx=P[(i+1)%P.length];let k=0;
+ const A=[],B=[];p.im.forEach((a,j)=>(a[1]/a[2]<1.3?A:B).push([a,j]));const rows=[];let three=0;
+ if(p.ro){p.ro.forEach(r=>rows.push(r.map(j=>[p.im[j],j])));A.length=B.length=0}
+ while(A.length||B.length){
+  if(A.length>1){const n=A.length==3&&!B.length||(!B.length&&three&&A.length>4)?3:2;rows.push(A.splice(0,n));three=!three}
+  else if(A.length)rows.push([A.shift(),...(B.length?[B.shift()]:[])]);
+  else if(rows.length&&rows[rows.length-1].length==1&&B.length>1)rows.push(B.splice(0,2));
+  if(B.length)rows.push([B.shift()]);
+ }
+ const gal=rows.map((r,ri)=>`<div class="row${r.length==1&&r[0][0][1]/r[0][0][2]<1.3?' solo':''}" style="grid-template-columns:${r.map(x=>(x[0][1]/x[0][2]).toFixed(3)+'fr').join(' ')}">${r.map(x=>`<figure${/ep\d/.test(x[0][0])?' class="pg"':""} style="aspect-ratio:${x[0][1]}/${x[0][2]}">${pic(x[0],p.t+', visuel '+(x[1]+1),'','controls',`(max-width:760px) 94vw, ${Math.round(94*(x[0][1]/x[0][2])/r.reduce((s,y)=>s+y[0][1]/y[0][2],0))}vw`,ri==0)}</figure>`).join('')}</div>`).join('');
+
+ return `<section class="top"><div class="nv lab"><a href="#accueil">Projets</a><span class="mu">${N(i)} / ${T}</span></div>
+  <h1 class="wide">${p.t}</h1>
+  <dl class="lab"><dt class="mu">Client</dt><dd>${p.c}</dd><dt class="mu">Cadre</dt><dd>${p.f}</dd><dt class="mu">Rôle</dt><dd>${p.r}</dd></dl>
+  <p>${p.x}</p></section>
+ <div class="gal">${gal}</div>
+
+ <a class="next" href="#${nx.id}"><span class="lab mu">Projet suivant, ${N(P.indexOf(nx))}</span><span class="t wide">${nx.t}</span></a>`;
+}
+const XP=[
+ ['2023 à 2025','Directeur artistique junior, graphiste','SuperSuper, studio de création visuelle, Paris','Alternance, 2 ans',['Directions artistiques et visuels pour les shootings photo et vidéo Lacoste, dont la série « Lacoste By » diffusée sur l’écran géant des Champs-Élysées','Propositions créatives pour de nombreux appels d’offres Lancôme, dont le Gifting Program, remporté','Modélisation et animation 3D sous Cinema 4D et Redshift : crocodiles Lacoste, produits, architectures','Storyboards, moodboards, maquettes et mockups, retouche et photomontage','Set design, installation lumière et assistance plateau','Suivi de production avec des studios 3D externes','Contenus et gestion des réseaux sociaux du studio']],
+ ['Depuis 2025','Graphiste indépendant','GTHR, Rennes','Freelance',['Projets d’identité visuelle, dont celle d’un food truck','Création de sites internet']],
+ ['2022','Graphiste','Morex Custom, Rennes','Stage, 5 semaines',['Supports print et digitaux : flyers, affiches, logos, signalétique','Développement de l’identité visuelle de la marque']],
+ ['2019','Graphiste','Cherry Hill, marque de vêtements, Rennes','Stage, 4 mois',['Visuels pour t-shirts et publications Instagram','Supports de communication print et digitaux']],
+ ['2018','Assistant PAO','Media Graphic, imprimerie, Rennes','Stage, 2 mois',['Mise en page de flyers, catalogues et brochures','Chaîne graphique et préparation de fichiers pour l’impression']]
+];
+const ED=[['2023 à 2025','Master Direction artistique','AGR, L’École de l’Image, en alternance'],['2021 à 2023','Bachelor Graphiste multimédia','AGR, L’École de l’Image'],['2018 à 2021','Bac Communication visuelle et plurimédia','Lycée Duguesclin, Rennes']];
+const SK=[['Graphisme','Identité visuelle, logo, charte graphique, mise en page, print, digital, réseaux sociaux'],['Direction artistique','Recherche, moodboards, pistes créatives, maquettes, set design'],['Image','Retouche, photomontage, photographie'],['Logiciels','Photoshop, Illustrator, InDesign, After Effects, Premiere Pro, Figma, Affinity Designer'],['IA et web','Claude, ChatGPT, Firefly, Runway, HTML et CSS'],['Motion et 3D','Animation de logo, bases de Cinema 4D']];
+function about(){
+ return `<section class="band"><div class="in"><span class="lab">Parcours</span><h1 class="wide">Antoine Gauthier</h1>
+  <p>Plus de deux ans d’expérience dans une agence à Paris, sur des projets comme Lacoste et Lancôme. Freelance depuis un an. Polyvalent, de l’identité visuelle au site internet et à toutes les déclinaisons, avec un vrai sens de l’esthétique. Passionné de sport automobile et de mode.</p>
+  <div class="meta lab"><span>Rennes, Paris</span><span>Français, anglais intermédiaire</span><a href="#contact">Me contacter</a></div></div></section>
+ <section class="cv"><h2 class="k lab">Expérience</h2><div class="v">${XP.map(x=>`<article><div class="lab mu">${x[0]}</div><div><h3>${x[1]}</h3><p class="mu">${x[2]}, ${x[3].toLowerCase()}</p><ul>${x[4].map(l=>`<li>${l}</li>`).join('')}</ul></div></article>`).join('')}</div></section>
+ <section class="cv"><h2 class="k lab">Formation</h2><div class="v">${ED.map(x=>`<article><div class="lab mu">${x[0]}</div><div><h3>${x[1]}</h3><p class="mu">${x[2]}</p></div></article>`).join('')}</div></section>
+ <section class="cv"><h2 class="k lab">Compétences</h2><div class="v sk">${SK.map(x=>`<div><h3 class="lab">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div></section>
+ <section class="cv"><h2 class="k lab">Clients</h2><div class="v"><p class="big">Lacoste, Lancôme, Coiff&amp;Co, SuperSuper</p></div></section>`;
+}
+function contact(){
+ return `<section class="band tall"><div class="in"><span class="lab">Contact</span>
+  <a class="mail" href="mailto:gauthierantoine35@gmail.com">gauthierantoine35@gmail.com</a>
+  <div class="soc"><a href="https://www.linkedin.com/in/antoine-gauthier-a75477203/">LinkedIn<span>→</span></a><a href="#a-propos">Parcours<span>→</span></a></div>
+  <p>06 29 17 04 89<br>Basé près de Rennes, prêt à m’installer à Paris.</p></div></section>`;
+}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const swap=v=>{if(v.dataset.lite||!v.src||v.src.includes('-b.mp4'))return;v.dataset.lite=1;lite=true;const t=v.currentTime;v.src=v.src.replace('-a.mp4','-b.mp4');v.addEventListener('loadedmetadata',()=>{if(t>.5)v.currentTime=t},{once:true});const p=v.play();if(p)p.catch(()=>{})};
+const start=v=>{if(!v.src){v.src=vs(v.dataset.src);v.muted=true;let w;v.addEventListener('waiting',()=>{clearTimeout(w);w=setTimeout(()=>{if(v.readyState<3&&!v.paused)swap(v)},2500)});v.addEventListener('playing',()=>clearTimeout(w))}const p=v.play();if(p)p.catch(()=>{})};
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)start(e.target);else if(e.target.src)e.target.pause()}),{threshold:.2});
+function render(){
+ const h=cur,p=P.find(x=>x.id==h);let v='home',html;
+ if(p)html=project(p);else if(h=='a-propos'){v=h;html=about()}else if(h=='contact'){v=h;html=contact()}else html=home();
+ app.innerHTML=`<div class="view">${html}</div>`;
+ document.querySelectorAll('header nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.n==v));
+ document.title=(p?p.t:h=='a-propos'?'Parcours':h=='contact'?'Contact':'GTHR')+', Antoine Gauthier';
+ window.scrollTo(0,0);pv.classList.remove('on');
+ seen.disconnect();app.querySelectorAll('.clip,#vid').forEach(c=>seen.observe(c));
+}
+app.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;mode=b.dataset.m;try{localStorage.setItem('gthr-mode4',mode)}catch(_){}const y=scrollY;render();scrollTo(0,y)});
+const step=(r,d)=>r.scrollBy({left:d*(r.firstElementChild.offsetWidth+16),behavior:calm?'auto':'smooth'});
+app.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)step(b.closest('.ser').querySelector('.rail'),+b.dataset.s)});
+app.addEventListener('keydown',e=>{const r=e.target.closest('.rail');if(r&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();step(r,e.key=='ArrowRight'?1:-1)}});
+app.addEventListener('mousemove',e=>{const r=e.target.closest('.list a');if(!r){pv.classList.remove('on');return}if(pv.getAttribute('src')!=r.dataset.i)pv.src=r.dataset.i;pv.style.left=e.clientX+'px';pv.style.top=e.clientY+'px';pv.classList.add('on')});
+const thl=document.getElementById('thl');
+const TN={light:'Clair',dark:'Sombre'},TO=['light','dark'];
+const setT=t=>{root.dataset.theme=t;thl.textContent=TN[t];try{localStorage.setItem('gthr-theme6',t)}catch(e){}};
+let t0='light';try{t0=localStorage.getItem('gthr-theme6')||'light'}catch(e){}setT(TN[t0]?t0:'light');
+document.getElementById('th').addEventListener('click',()=>setT(TO[(TO.indexOf(root.dataset.theme)+1)%2]));
+function go(x){cur=x;try{location.hash=x}catch(_){}render()}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();go(a.getAttribute('href').slice(1)||'accueil')});
+window.addEventListener('hashchange',()=>{const x=location.hash.slice(1);if(x!==cur&&(x||cur!='accueil')){cur=x;render()}});
+let dg=null,dm=0;
+document.addEventListener('pointerdown',e=>{const s=e.target.closest('.strip');dm=0;if(s&&e.pointerType=='mouse'&&!e.button){dg={s,x:e.clientX,l:s.scrollLeft,v:0,p:e.clientX}}});
+document.addEventListener('pointermove',e=>{if(!dg)return;const d=e.clientX-dg.x;if(Math.abs(d)>5){dm=1;dg.s.classList.add('drag')}dg.v=e.clientX-dg.p;dg.p=e.clientX;dg.s.scrollLeft=dg.l-d});
+const de=()=>{if(!dg)return;const s=dg.s;let v=dg.v;dg=null;(function f(){if(Math.abs(v)<.6||dg){s.classList.remove('drag');return}s.scrollLeft-=v;v*=.93;requestAnimationFrame(f)})()};
+document.addEventListener('pointerup',de);document.addEventListener('pointercancel',de);
+document.addEventListener('dragstart',e=>{if(e.target.closest('.strip'))e.preventDefault()});
+document.addEventListener('click',e=>{if(dm&&e.target.closest('.strip')){e.preventDefault();e.stopPropagation();dm=0}},true);
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName!='IMG'||!i.getAttribute('src'))return;const n=+(i.dataset.r||0);if(n<4){i.dataset.r=n+1;const u=i.getAttribute('src').split('?')[0];setTimeout(()=>{i.removeAttribute('srcset');i.src=u+'?r='+(n+1)},600*(n+1))}},true);
+const pre=new Set();document.addEventListener('pointerover',e=>{const a=e.target.closest('a[href^="#"]');if(!a||lite)return;const p=P.find(x=>'#'+x.id==a.getAttribute('href'));if(!p||pre.has(p.id))return;pre.add(p.id);const f=(p.ro?p.im[p.ro[0][0]]:p.im[0]);if(f&&!f[3]){new Image().src=f[0]}});
+render();
+const ld=document.getElementById('load'),pc=document.getElementById('pct'),lb=document.getElementById('lb');
+{const s=performance.now();const tick=()=>{const q=Math.min(1,(performance.now()-s)/600),e=1-Math.pow(1-q,3);pc.textContent=Math.round(e*100);lb.style.transform=`scaleX(${e})`;if(q<1)requestAnimationFrame(tick);else setTimeout(()=>{ld.classList.add('out');setTimeout(()=>ld.remove(),700)},60)};requestAnimationFrame(tick)}
+}
+
+{const z=document.createElement('dialog');z.id='zm';z.setAttribute('aria-label','Image agrandie');z.innerHTML='<img alt=""><button>Fermer</button>';document.body.append(z);z.onclick=()=>z.close();document.addEventListener('click',e=>{const i=e.target.closest('.gal img');if(i){z.firstChild.src=i.src;z.firstChild.alt=i.alt;z.showModal()}})}
+</script>
+</body>
+</html>
